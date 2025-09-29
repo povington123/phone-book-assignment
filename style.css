@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; }
+.card { border-radius: 12px; }
+.table td { vertical-align: middle; }
+.small-muted { font-size: 0.85rem; color: #666; }

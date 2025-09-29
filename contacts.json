@@ -1,0 +1,17 @@
+[
+  {
+    "id": "c1",
+    "name": "Alice Johnson",
+    "phone": "9876543210"
+  },
+  {
+    "id": "c2",
+    "name": "Bob Kumar",
+    "phone": "9123456780"
+  },
+  {
+    "id": "c3",
+    "name": "Charlie Lee",
+    "phone": "9001122334"
+  }
+]
